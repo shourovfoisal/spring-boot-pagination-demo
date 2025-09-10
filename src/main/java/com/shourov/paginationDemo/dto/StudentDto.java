@@ -2,7 +2,9 @@ package com.shourov.paginationDemo.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
+import lombok.Getter;
 
+@Getter
 @AllArgsConstructor
 @Builder
 public class StudentDto {
